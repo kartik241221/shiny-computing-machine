@@ -1,0 +1,640 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Vanshika ♡</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+ background:#fff5f8;
+ color:#713b52;
+ font-family:Georgia,serif;
+ overflow-x:hidden;
+}
+
+nav{
+ position:sticky;top:0;z-index:10;
+ background:#fffafceF;
+ backdrop-filter:blur(12px);
+ padding:17px 8px;
+ display:flex;justify-content:center;
+ gap:20px;flex-wrap:wrap;
+ box-shadow:0 3px 15px #a94c7010;
+}
+
+nav a{
+ text-decoration:none;color:#a34c70;
+ font:11px Arial;letter-spacing:1px;
+}
+
+.hero{
+ min-height:90vh;
+ display:flex;align-items:center;
+ justify-content:center;text-align:center;
+ padding:30px 20px;
+ background:linear-gradient(135deg,#ffe0eb,#fff8fa,#fbd6e4);
+ position:relative;overflow:hidden;
+}
+
+.hero-content{max-width:700px;z-index:1}
+
+.small{
+ color:#b45b7e;letter-spacing:4px;
+ text-transform:uppercase;font-size:11px;
+}
+
+h1{
+ font-size:clamp(60px,12vw,110px);
+ font-weight:normal;margin:25px 0;
+ color:#b44e78;
+}
+
+.hero p{font-size:20px;line-height:1.9}
+
+.btn{
+ display:inline-block;margin:20px 5px;
+ padding:14px 28px;
+ border:1px solid #bd6689;
+ border-radius:30px;
+ color:#a4486d;background:#fff;
+ cursor:pointer;font-size:14px;
+ transition:.3s;
+}
+
+.btn:hover{
+ background:#bd6689;color:white;
+ transform:translateY(-4px);
+}
+
+section{padding:80px 20px;text-align:center}
+
+.heading{
+ font-size:clamp(32px,6vw,48px);
+ font-weight:normal;margin:20px 0;
+}
+
+.description{
+ max-width:650px;margin:auto;
+ line-height:2;font-size:17px;
+ color:#876477;
+}
+
+.heart{
+ position:fixed;bottom:-30px;
+ color:#e98aaa;pointer-events:none;
+ animation:float 7s linear forwards;
+ z-index:0;
+}
+
+@keyframes float{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+.reasons{background:white}
+
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ max-width:950px;gap:20px;
+ margin:40px auto;
+}
+
+.card{
+ background:#fff3f7;padding:30px 20px;
+ border-radius:18px;
+ border:1px solid #f3d5e0;
+ transition:.3s;
+}
+
+.card:hover{transform:translateY(-7px)}
+
+.card span{font-size:35px}
+
+.card h3{margin:15px;color:#ae5579}
+
+.card p{line-height:1.8;color:#876477}
+
+/* Hindi poetry */
+
+.poetry{
+ background:linear-gradient(135deg,#ffe8f0,#fff8fa);
+}
+
+.poem{
+ max-width:700px;margin:35px auto;
+ padding:40px 25px;
+ background:#fff;
+ border-radius:15px;
+ box-shadow:0 12px 35px #9f57751b;
+ font-size:21px;line-height:2.2;
+ font-style:italic;
+}
+
+/* Letter */
+
+.letter-box{
+ max-width:700px;margin:35px auto;
+ padding:40px;background:white;
+ border:1px solid #f3d5e0;
+ border-radius:15px;
+ text-align:left;
+ box-shadow:0 10px 30px #9f57751b;
+}
+
+.letter-box p{
+ font-size:17px;line-height:2;
+ margin-bottom:18px;
+}
+
+/* Notes */
+
+.notes{background:#fff}
+
+.note-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+ gap:20px;max-width:850px;
+ margin:35px auto;
+}
+
+.note{
+ background:#fff0c9;
+ min-height:150px;
+ padding:25px;
+ border-radius:5px;
+ box-shadow:3px 5px 15px #6b4b2b15;
+ cursor:pointer;
+ transition:.3s;
+}
+
+.note:nth-child(2){background:#fce0eb}
+.note:nth-child(3){background:#e8e3ff}
+.note:nth-child(4){background:#e0f2e6}
+
+.note:hover{transform:rotate(-2deg) scale(1.04)}
+
+.note strong{display:block;margin-bottom:15px}
+
+.note p{font-size:14px;line-height:1.7}
+
+/* Game */
+
+.game{background:#fff1f6}
+
+.game-box{
+ max-width:600px;margin:30px auto;
+ background:white;padding:30px 20px;
+ border-radius:20px;
+ box-shadow:0 10px 30px #9f57751b;
+}
+
+.hearts{
+ display:flex;justify-content:center;
+ flex-wrap:wrap;gap:15px;margin:30px;
+}
+
+.heart-btn{
+ font-size:38px;background:none;
+ border:0;cursor:pointer;
+ transition:.2s;
+}
+
+.heart-btn:hover{transform:scale(1.3)}
+
+.result{
+ margin:20px auto;
+ min-height:55px;
+ font-size:18px;line-height:1.7;
+ color:#b44e78;
+}
+
+/* Quiz */
+
+.quiz{background:#fff}
+
+.options{
+ display:grid;gap:12px;
+ max-width:400px;margin:25px auto;
+}
+
+.options button{
+ padding:15px;border:1px solid #eac0d0;
+ background:#fff5f8;color:#80445e;
+ border-radius:12px;cursor:pointer;
+ font-size:15px;
+}
+
+.options button:hover{background:#f9dce7}
+
+/* Modal */
+
+.modal{
+ display:none;
+ position:fixed;inset:0;
+ z-index:50;
+ background:#30132299;
+ align-items:center;justify-content:center;
+ padding:20px;
+}
+
+.modal-box{
+ background:#fff8fb;
+ max-width:420px;width:100%;
+ padding:35px 25px;
+ text-align:center;border-radius:20px;
+ animation:pop .3s ease;
+}
+
+@keyframes pop{
+ from{transform:scale(.7);opacity:0}
+ to{transform:scale(1);opacity:1}
+}
+
+.close{
+ float:right;border:0;
+ background:none;font-size:22px;
+ cursor:pointer;color:#a4486d;
+}
+
+#surprise{
+ display:none;margin:25px auto;
+ max-width:500px;padding:25px;
+ background:#ffe6ef;border-radius:15px;
+ line-height:2;
+}
+
+footer{
+ padding:35px;background:#f8dce7;
+ text-align:center;color:#9c5271;
+}
+
+@media(max-width:600px){
+ .letter-box{padding:25px}
+ .poem{font-size:18px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#poetry">SHAYARI</a>
+<a href="#notes">NOTES</a>
+<a href="#game">GAME</a>
+<a href="#letter">LETTER</a>
+</nav>
+
+<!-- Welcome -->
+
+<header class="hero" id="home">
+<div class="hero-content">
+
+<div class="small">A little world made for someone special</div>
+
+<h1>Vanshika ♡</h1>
+
+<p>
+कुछ लोग ज़िंदगी में फूलों की तरह आते हैं,<br>
+और अपने होने से हर पल को खूबसूरत बना जाते हैं।
+</p>
+
+<a href="#poetry" class="btn">Enter Your Little World ♡</a>
+
+</div>
+</header>
+
+<!-- Shayari -->
+
+<section class="poetry" id="poetry">
+
+<div class="small">Kuch dil ki baatein</div>
+
+<h2 class="heading">कुछ अनकहे एहसास 🌷</h2>
+
+<div class="poem">
+ना कोई ख़ास वजह है,<br>
+ना कोई ख़ास बात है,<br>
+बस तुम्हारा होना ही<br>
+एक खूबसूरत एहसास है।<br><br>
+
+कभी हँसी बनकर,<br>
+कभी प्यारी सी याद बनकर,<br>
+कुछ लोग दिल के करीब रहते हैं,<br>
+एक खूबसूरत एहसास बनकर। ♡
+</div>
+
+</section>
+
+<!-- Reasons -->
+
+<section class="reasons">
+
+<div class="small">Little things matter</div>
+
+<h2 class="heading">A Few Things About You</h2>
+
+<div class="cards">
+
+<div class="card">
+<span>🌸</span>
+<h3>Your Smile</h3>
+<p>एक मुस्कान जो किसी भी साधारण दिन को खास बना दे।</p>
+</div>
+
+<div class="card">
+<span>✨</span>
+<h3>Your Presence</h3>
+<p>कुछ लोगों का साथ ही सबसे प्यारा एहसास होता है।</p>
+</div>
+
+<div class="card">
+<span>🦋</span>
+<h3>Your Personality</h3>
+<p>तुम्हारी अपनी एक अलग खूबसूरती है।</p>
+</div>
+
+<div class="card">
+<span>💗</span>
+<h3>Just You</h3>
+<p>तुम जैसी हो, वैसी ही खास हो।</p>
+</div>
+
+</div>
+</section>
+
+<!-- Notes -->
+
+<section class="notes" id="notes">
+
+<div class="small">Little surprises</div>
+
+<h2 class="heading">Open A Little Note 💌</h2>
+
+<p class="description">
+हर नोट में एक छोटी सी बात छुपी है।
+</p>
+
+<div class="note-grid">
+
+<div class="note" onclick="openNote(0)">
+<strong>🌷 Note 01</strong>
+<p>Tap to open...</p>
+</div>
+
+<div class="note" onclick="openNote(1)">
+<strong>💗 Note 02</strong>
+<p>Something sweet...</p>
+</div>
+
+<div class="note" onclick="openNote(2)">
+<strong>🦋 Note 03</strong>
+<p>A little reminder...</p>
+</div>
+
+<div class="note" onclick="openNote(3)">
+<strong>✨ Note 04</strong>
+<p>Just for you...</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Heart game -->
+
+<section class="game" id="game">
+
+<div class="small">A little game</div>
+
+<h2 class="heading">Choose Your Lucky Heart 💗</h2>
+
+<p class="description">
+चार दिलों में से एक चुनो और अपना प्यारा सा संदेश पाओ!
+</p>
+
+<div class="game-box">
+
+<div class="hearts">
+<button class="heart-btn" onclick="chooseHeart(0)">💗</button>
+<button class="heart-btn" onclick="chooseHeart(1)">💖</button>
+<button class="heart-btn" onclick="chooseHeart(2)">💕</button>
+<button class="heart-btn" onclick="chooseHeart(3)">💝</button>
+</div>
+
+<div class="result" id="heartResult">
+तुम्हारा दिल कौन सा संदेश चुनेगा?
+</div>
+
+<button class="btn" onclick="resetHeart()">Play Again ↻</button>
+
+</div>
+</section>
+
+<!-- Quiz -->
+
+<section class="quiz">
+
+<div class="small">A tiny personality quiz</div>
+
+<h2 class="heading">What Makes A Day Beautiful? 🌸</h2>
+
+<div class="game-box">
+
+<p id="question" style="font-size:18px;line-height:1.8">
+तुम्हारे लिए एक खूबसूरत दिन का मतलब क्या है?
+</p>
+
+<div class="options" id="options">
+
+<button onclick="answer('A peaceful day and a beautiful smile 🌷')">
+A peaceful day 🌷
+</button>
+
+<button onclick="answer('A day full of laughter and fun 🦋')">
+Lots of laughter 🦋
+</button>
+
+<button onclick="answer('Little surprises and lovely memories 💗')">
+Sweet surprises 💗
+</button>
+
+</div>
+
+<div class="result" id="quizResult"></div>
+
+</div>
+</section>
+
+<!-- Letter -->
+
+<section id="letter">
+
+<div class="small">From the heart</div>
+
+<h2 class="heading">एक छोटी सी चिट्ठी 💌</h2>
+
+<div class="letter-box">
+
+<p>प्रिय वंशिका,</p>
+
+<p>
+यह छोटी सी वेबसाइट कोई बहुत बड़ी चीज़ नहीं है,
+बस एक छोटा सा प्रयास है तुम्हारे चेहरे पर
+एक प्यारी सी मुस्कान लाने का।
+</p>
+
+<p>
+ज़िंदगी में बहुत सी चीज़ें बदलती रहती हैं,
+दिन बदलते हैं, मौसम बदलते हैं,
+लेकिन कुछ यादें हमेशा खूबसूरत बनी रहती हैं।
+</p>
+
+<p>
+हमेशा अपने सपनों को पूरा करना,
+खुद पर विश्वास रखना और अपनी मुस्कान
+को कभी खोने मत देना।
+</p>
+
+<p>
+क्योंकि तुम भी इस दुनिया की उन खूबसूरत
+चीज़ों में से एक हो जिन्हें शब्दों में
+पूरी तरह बयाँ करना आसान नहीं।
+</p>
+
+<p style="text-align:right;color:#b44e78">
+तुम्हारे लिए, ढेर सारी शुभकामनाओं के साथ। ♡
+</p>
+
+</div>
+</section>
+
+<!-- Surprise -->
+
+<section class="surprise">
+
+<div class="small">One last surprise</div>
+
+<h2 class="heading">Something Special ✨</h2>
+
+<p class="description">
+क्या तुम एक आखिरी छोटा सा सरप्राइज़ खोलना चाहोगी?
+</p>
+
+<button class="btn" onclick="showSurprise()">
+Open Your Surprise 💌
+</button>
+
+<div id="surprise">
+<h2>Hey Vanshika! 🌷</h2>
+<p>
+याद रखना — तुम अपने आप में खास हो।<br>
+तुम्हारे सपने मायने रखते हैं।<br>
+तुम्हारी खुशी मायने रखती है।<br>
+और तुम्हारी मुस्कान हमेशा बनी रहे,<br>
+यही इस छोटी सी दुनिया की सबसे प्यारी दुआ है। ♡
+</p>
+</div>
+
+</section>
+
+<footer>
+Made with care, just for Vanshika ♡<br><br>
+एक छोटी सी दुनिया, सिर्फ तुम्हारे नाम।
+</footer>
+
+<!-- Popup -->
+
+<div class="modal" id="modal" onclick="closeOutside(event)">
+<div class="modal-box">
+
+<button class="close" onclick="closeNote()">×</button>
+
+<div style="font-size:40px">💌</div>
+
+<h2 style="margin:15px" id="modalTitle">A little note</h2>
+
+<p id="modalText" style="line-height:1.9"></p>
+
+<button class="btn" onclick="closeNote()">Keep Smiling ♡</button>
+
+</div>
+</div>
+
+<script>
+
+// Floating hearts
+function floatingHeart(){
+ const heart=document.createElement("div");
+ heart.className="heart";
+ heart.innerHTML=["♡","♥","💕","🌸"][Math.floor(Math.random()*4)];
+ heart.style.left=Math.random()*100+"vw";
+ heart.style.fontSize=(15+Math.random()*20)+"px";
+ heart.style.animationDuration=(5+Math.random()*5)+"s";
+ document.body.appendChild(heart);
+ setTimeout(()=>heart.remove(),10000);
+}
+setInterval(floatingHeart,1000);
+
+// Popup notes
+const notes=[
+ ["A little reminder 🌷","तुम्हें हर दिन खुद पर गर्व करने की एक नई वजह मिले।"],
+ ["A sweet thought 💗","छोटी-छोटी खुशियाँ ही ज़िंदगी को खूबसूरत बनाती हैं।"],
+ ["For your smile 🦋","कभी अपनी मुस्कान की वजह खुद भी बन जाना।"],
+ ["One wish ✨","तुम्हारे सारे अच्छे सपने धीरे-धीरे सच हों।"]
+];
+
+function openNote(i){
+ document.getElementById("modalTitle").innerText=notes[i][0];
+ document.getElementById("modalText").innerText=notes[i][1];
+ document.getElementById("modal").style.display="flex";
+}
+
+function closeNote(){
+ document.getElementById("modal").style.display="none";
+}
+
+function closeOutside(e){
+ if(e.target.id==="modal")closeNote();
+}
+
+// Heart game
+const messages=[
+ "तुम्हारे लिए आज की दुआ: हर दिन खुशियों से भरा हो। 🌷",
+ "एक प्यारी सी याद, एक प्यारी सी मुस्कान। 💗",
+ "तुम्हारे सपनों को हमेशा नई उड़ान मिले। 🦋",
+ "आज खुद को थोड़ा extra प्यार और सम्मान देना। ✨"
+];
+
+function chooseHeart(i){
+ document.getElementById("heartResult").innerText=messages[i];
+}
+
+function resetHeart(){
+ document.getElementById("heartResult").innerText=
+ "तुम्हारा दिल कौन सा संदेश चुनेगा?";
+}
+
+// Mini quiz
+function answer(message){
+ document.getElementById("quizResult").innerText=
+ "तुम्हारा जवाब: "+message+" ♡";
+}
+
+// Final surprise
+function showSurprise(){
+ const box=document.getElementById("surprise");
+ box.style.display="block";
+ box.scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+</script>
+
+</body>
+</html>
